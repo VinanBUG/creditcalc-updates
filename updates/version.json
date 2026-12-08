@@ -1,0 +1,11 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "CreditCalc.apk",
+  "sha256": "61bf32e4d7ab550ffb29e9cf0cbcea569a4ce129726387e0dd826d45b6b729c7",
+  "size": 1449128,
+  "changes": [
+    "Онлайн-оновлення застосунку",
+    "Умови кредитних програм оновлюються з інтернету"
+  ]
+}
